@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: documind
+Version: 0.1.0
+Requires-Python: >=3.10
+Requires-Dist: numpy
+Requires-Dist: rank-bm25
+Provides-Extra: models
+Requires-Dist: sentence-transformers; extra == "models"
+Provides-Extra: pg
+Requires-Dist: psycopg[binary]; extra == "pg"
+Requires-Dist: pgvector; extra == "pg"
+Provides-Extra: ragas
+Requires-Dist: ragas==0.2.15; extra == "ragas"
+Requires-Dist: langchain-openai<0.4; extra == "ragas"
+Requires-Dist: langchain-community<0.4; extra == "ragas"
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"

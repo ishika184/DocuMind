@@ -1,0 +1,17 @@
+numpy
+rank-bm25
+
+[dev]
+pytest
+
+[models]
+sentence-transformers
+
+[pg]
+psycopg[binary]
+pgvector
+
+[ragas]
+ragas==0.2.15
+langchain-openai<0.4
+langchain-community<0.4

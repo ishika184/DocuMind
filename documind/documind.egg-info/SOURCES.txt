@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+documind/__init__.py
+documind/chunking.py
+documind/cli.py
+documind/models.py
+documind/ragas_eval.py
+documind/stores.py
+documind/web.py
+documind.egg-info/PKG-INFO
+documind.egg-info/SOURCES.txt
+documind.egg-info/dependency_links.txt
+documind.egg-info/entry_points.txt
+documind.egg-info/requires.txt
+documind.egg-info/top_level.txt
+tests/test_core.py

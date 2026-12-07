@@ -1,0 +1,842 @@
+{
+ "hash|token_128|dense|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|token_128|keyword|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|token_128|hybrid|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|token_512|dense|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|token_512|keyword|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|token_512|hybrid|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave Full-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work Employees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses Expense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security Passwords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|sentence_128|dense|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|sentence_128|keyword|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|sentence_128|hybrid|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|sentence_512|dense|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|sentence_512|keyword|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|sentence_512|hybrid|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  }
+ ],
+ "hash|sentence_window|dense|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase.",
+    "Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days.",
+    "Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days.",
+    "Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees."
+   ]
+  }
+ ],
+ "hash|sentence_window|keyword|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase.",
+    "Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase.",
+    "Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements."
+   ]
+  }
+ ],
+ "hash|sentence_window|hybrid|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase.",
+    "Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week.",
+    "Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements. # Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees. # Security\nPasswords are rotated every 90 days.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over. # Remote work\nEmployees may work remotely three days a week."
+   ]
+  }
+ ],
+ "hash|markdown|dense|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over.",
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over."
+   ]
+  }
+ ],
+ "hash|markdown|keyword|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees."
+   ]
+  }
+ ],
+ "hash|markdown|hybrid|none": [
+  {
+   "question": "How much paid leave do full-time staff get?",
+   "answer": "24 days per year.",
+   "evidence": [
+    "24 days of paid leave"
+   ],
+   "contexts": [
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees."
+   ]
+  },
+  {
+   "question": "How many days can I work from home?",
+   "answer": "Three days a week.",
+   "evidence": [
+    "remotely three days a week"
+   ],
+   "contexts": [
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "What is the deadline for expense claims?",
+   "answer": "Within 30 days of purchase.",
+   "evidence": [
+    "within 30 days of purchase"
+   ],
+   "contexts": [
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour."
+   ]
+  },
+  {
+   "question": "When should a lost laptop be reported?",
+   "answer": "Within one hour.",
+   "evidence": [
+    "reported to IT within one hour"
+   ],
+   "contexts": [
+    "# Security\nPasswords are rotated every 90 days. Lost laptops must be reported to IT within one hour.",
+    "# Remote work\nEmployees may work remotely three days a week. A manager must approve fully remote arrangements.",
+    "# Expenses\nExpense claims must be filed within 30 days of purchase. Receipts are required above 500 rupees.",
+    "# Leave\nFull-time staff receive 24 days of paid leave per year. Unused leave of up to 8 days carries over."
+   ]
+  }
+ ]
+}
